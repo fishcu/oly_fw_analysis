@@ -46,6 +46,9 @@ availability at the original host.
   `0e5c238cebc23b1f5d1f01ddd54c6122a8b70a2e99d142ee86fbc85b39408440`.
   See the [verified protocol reference](../docs/protocols/om-3/TETHERING.md) and
   [source/date qualifications](community-reports.json).
+- [caduceus-ep7](https://github.com/cakelesscoder/caduceus-ep7) layers `ev_iso_step`,
+  `focus_ring` and `peaking_page`, December 2026: the E-P7 implementation and camera
+  tests behind the [E-P7 hidden menu rows reference](../docs/features/e-p7/HIDDEN_MENU_ROWS.md).
 
 ## Manuals and interfaces
 
