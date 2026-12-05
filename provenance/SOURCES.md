@@ -46,6 +46,9 @@ availability at the original host.
   `0e5c238cebc23b1f5d1f01ddd54c6122a8b70a2e99d142ee86fbc85b39408440`.
   See the [verified protocol reference](../docs/protocols/om-3/TETHERING.md) and
   [source/date qualifications](community-reports.json).
+- [caduceus-ep7](https://github.com/cakelesscoder/caduceus-ep7) `spot_af` layer,
+  December 2026: the E-P7 implementation and camera tests behind the
+  [E-P7 spot metering reference](../docs/features/e-p7/SPOT_AF_TARGET.md).
 
 ## Manuals and interfaces
 
